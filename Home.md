@@ -1,5 +1,3 @@
-Welcome to the notes wiki!
-
 # Java and Android Resources:
 
 
