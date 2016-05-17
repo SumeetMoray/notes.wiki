@@ -1,4 +1,4 @@
-###License and Copyrights :
+###License and Content Usage :
 
 Unless and otherwise stated, all the the content in this wiki will be available as creative commons, Apache license version 2.
 
