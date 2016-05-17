@@ -11,7 +11,9 @@ If all of this useful information is compiled and organized into a one place lik
 
 This wiki, will contain and discuss the latest software development trends which is followed across the industry. 
 
-##Intended Audience: We will make our best efforts in order to make this wiki, comprehensible to the beginner. But this wiki, is primarily intended for an intermediate developer, or someone who has at least the basic knowledge on software development and wishes to advance further in java, android. 
+##Intended Audience: 
+
+We will make our best efforts in order to make this wiki, comprehensible to the beginner. But this wiki, is primarily intended for an intermediate developer, or someone who has at least the basic knowledge on software development and wishes to advance further in java, android. 
 
 This wiki, will be built by random updates and contribution by me and anyone else who wishes to contribute.
 
